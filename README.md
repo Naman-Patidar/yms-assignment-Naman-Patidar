@@ -126,6 +126,3 @@ the day before was a test day, and those values would give its answer away. Thei
   test dates.
 
 
-**What should `NOTES.md` cover?** Your features, your model, how you chose its threshold on the training
-dates (for example a walk-forward or a time-based split), and what you tried that did not work.
-
